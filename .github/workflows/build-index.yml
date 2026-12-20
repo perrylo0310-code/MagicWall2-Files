@@ -1,0 +1,89 @@
+name: Build Overrides Index
+
+on:
+  push:
+    branches: [ main ]
+    paths:
+      - 'overrides/**'
+      - '!overrides/index.json'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  build-index:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Generate overrides/index.json
+        run: |
+          python3 - <<'PY'
+          import hashlib, json, os, re
+          from datetime import datetime, timezone
+          from pathlib import Path
+
+          root = Path("overrides")
+          root.mkdir(exist_ok=True)
+          versions = {}
+
+          def infer_rel_path(sub_rel: str) -> str:
+              """若直接把單檔丟在 overrides/{ver}/{hero}/{skin}/ 底下，自動推斷標準遊戲相對路徑。"""
+              p = sub_rel.replace("\\", "/").lstrip("/")
+              if "/" in p:
+                  return p
+              low = p.lower()
+              if low == "commonactions.pkg.bytes" or re.fullmatch(r"actor_\d+_actions\.pkg\.bytes", low):
+                  return f"Ages/Prefab_Characters/Prefab_Hero/{p}"
+              if re.fullmatch(r"actor_\d+_infos\.pkg\.bytes", low):
+                  return f"Prefab_Characters/{p}"
+              if re.fullmatch(r"\d+_assetref\.bytes", low):
+                  return f"AssetRefs/Hero/{p}"
+              if low.endswith(".assetbundle"):
+                  return f"assetbundle/battle/skin/{p}"
+              return p
+
+          for ver_dir in sorted(p for p in root.iterdir() if p.is_dir()):
+              ver_key = ver_dir.name
+              ver_map = {}
+              for hero_dir in sorted(p for p in ver_dir.iterdir() if p.is_dir()):
+                  hero_key = hero_dir.name
+                  for skin_dir in sorted(p for p in hero_dir.iterdir() if p.is_dir()):
+                      skin_key = f"{hero_key}/{skin_dir.name}"
+                      entries = []
+                      for f in sorted(x for x in skin_dir.rglob("*") if x.is_file()):
+                          if f.name.startswith(".") or f.name.lower() == "readme.md":
+                              continue
+                          sub_rel = f.relative_to(skin_dir).as_posix()
+                          rel_path = infer_rel_path(sub_rel)
+                          data = f.read_bytes()
+                          entries.append({
+                              "relPath": rel_path,
+                              "repoPath": f.as_posix(),
+                              "size": len(data),
+                              "sha256": hashlib.sha256(data).hexdigest(),
+                          })
+                      if entries:
+                          ver_map[skin_key] = entries
+              if ver_map:
+                  versions[ver_key] = ver_map
+
+          payload = {
+              "schema": 1,
+              "generatedAt": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
+              "versions": versions,
+          }
+          out_path = root / "index.json"
+          out_path.write_text(json.dumps(payload, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+          print(f"Generated {out_path} with {sum(len(v) for v in versions.values())} skin override folder(s).")
+          PY
+
+      - name: Commit updated overrides/index.json
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add overrides/index.json
+          git diff --cached --quiet || git commit -m "chore: auto-update overrides/index.json"
+          git push
