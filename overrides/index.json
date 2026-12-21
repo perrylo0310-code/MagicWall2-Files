@@ -1,14 +1,20 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-21T07:05:34Z",
+  "generatedAt": "2026-12-21T07:35:17Z",
   "versions": {
     "common": {
       "167/16707": [
         {
           "relPath": "assetbundle/battle/skin/1678_sunwukong_aw1_battle.assetbundle",
           "repoPath": "overrides/common/167/16707/1678_sunwukong_aw1_battle.assetbundle",
-          "size": 419234,
-          "sha256": "62e29965d742527e7e778cc0f81204274daf964b6d5ce2ac95898fd784c6acde"
+          "size": 419236,
+          "sha256": "278bbcf7cc2c6049f35689abf30079aebdf416258fd135d2e7012ec9bca9325a"
+        },
+        {
+          "relPath": "Ages/Prefab_Characters/Prefab_Hero/Actor_167_Actions.pkg.bytes",
+          "repoPath": "overrides/common/167/16707/Actor_167_Actions.pkg.bytes",
+          "size": 42145,
+          "sha256": "26fe26250d55d216acd560b6bc5ad957b01206662a3b4f5ea01497f7a43f20ec"
         }
       ]
     }
