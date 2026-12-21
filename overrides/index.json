@@ -1,14 +1,14 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-20T20:10:36Z",
+  "generatedAt": "2026-12-21T07:05:34Z",
   "versions": {
     "common": {
       "167/16707": [
         {
           "relPath": "assetbundle/battle/skin/1678_sunwukong_aw1_battle.assetbundle",
           "repoPath": "overrides/common/167/16707/1678_sunwukong_aw1_battle.assetbundle",
-          "size": 214021,
-          "sha256": "02d3f0ab0ed7539bf9c07fa7fea431a7e76725fd8789c65a0572532f4196fa85"
+          "size": 419234,
+          "sha256": "62e29965d742527e7e778cc0f81204274daf964b6d5ce2ac95898fd784c6acde"
         }
       ]
     }
