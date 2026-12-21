@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-21T15:29:53Z",
+  "generatedAt": "2026-12-21T15:38:54Z",
   "versions": {
     "common": {
       "111/11123": [
@@ -21,28 +21,28 @@
         {
           "relPath": "assetbundle/battle/skin/11621_jingke_aw1_battle.assetbundle",
           "repoPath": "overrides/common/116/11620/11621_jingke_aw1_battle.assetbundle",
-          "size": 312728,
-          "sha256": "ee3dc51fd9aeac6c72408189c63733718e9cc6964180235b0fb442e891c8a5c2"
+          "size": 420174,
+          "sha256": "aca59b811122d22e9c0bf55c9176fb568ff38de63a48f11fb344fe30193f8e97"
         },
         {
           "relPath": "assetbundle/battle/skin/11621_jingke_aw1_battle_low.assetbundle",
           "repoPath": "overrides/common/116/11620/11621_jingke_aw1_battle_low.assetbundle",
-          "size": 129187,
-          "sha256": "d9d41bae5e57fdbbcf088f926dec9a005d840d039bcbb4690364d17da11ea0ce"
+          "size": 129427,
+          "sha256": "5b41482dc1c976810454aa61098534d5a7466db8ca6b27aef9ff932cc164f4aa"
         }
       ],
       "133/13311": [
         {
           "relPath": "assetbundle/battle/skin/13312_direnjie_aw1_battle.assetbundle",
           "repoPath": "overrides/common/133/13311/13312_direnjie_aw1_battle.assetbundle",
-          "size": 34649,
-          "sha256": "ad46e29b753f053a59a0cbcefccd63103177283452de1a63901e87d75d2eee8c"
+          "size": 34630,
+          "sha256": "0b9583b608d45fc1164f899400fc76733c79ddcdd9acea2a56e84d7d513823d2"
         },
         {
           "relPath": "assetbundle/battle/skin/13312_direnjie_aw1_battle_low.assetbundle",
           "repoPath": "overrides/common/133/13311/13312_direnjie_aw1_battle_low.assetbundle",
-          "size": 13657,
-          "sha256": "5a7064ba0d8d52b2539b026452a5674f2817ba5d9ec8c79402049b2940b97c19"
+          "size": 13637,
+          "sha256": "c6202979e32e6d0773c3a1621532abffa5c609c04ac21e917729b1a3fb031685"
         }
       ],
       "167/16707": [
