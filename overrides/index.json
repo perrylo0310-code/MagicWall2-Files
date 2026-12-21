@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-21T08:33:05Z",
+  "generatedAt": "2026-12-21T08:33:39Z",
   "versions": {
     "common": {
       "111/11123": [
@@ -9,6 +9,12 @@
           "repoPath": "overrides/common/111/11123/1",
           "size": 1,
           "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b"
+        },
+        {
+          "relPath": "assetbundle/battle/skin/11124_sunshangxiang_battle.assetbundle",
+          "repoPath": "overrides/common/111/11123/11124_sunshangxiang_battle.assetbundle",
+          "size": 6965378,
+          "sha256": "d1639423ba792a7627b6e1211f3c02cf30ed366b1ccd3bf78b619fd370225bdb"
         }
       ],
       "167/16707": [
