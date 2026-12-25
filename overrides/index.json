@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-25T09:36:27Z",
+  "generatedAt": "2026-12-25T14:24:06Z",
   "versions": {
     "common": {
       "116/11620": [
@@ -15,6 +15,14 @@
           "repoPath": "overrides/common/116/11620/11621_jingke_aw1_battle_low.assetbundle",
           "size": 129427,
           "sha256": "5b41482dc1c976810454aa61098534d5a7466db8ca6b27aef9ff932cc164f4aa"
+        }
+      ],
+      "123/12313": [
+        {
+          "relPath": "Ages/Prefab_Characters/Prefab_Hero/Actor_123_Actions.pkg.bytes",
+          "repoPath": "overrides/common/123/12313/Actor_123_Actions.pkg.bytes",
+          "size": 73754,
+          "sha256": "55dbfbc6b27b1d96011b88bf6b4fdf13697565ef9fc2eb695840a9ae7067217f"
         }
       ],
       "133/13311": [
