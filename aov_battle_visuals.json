@@ -3,7 +3,7 @@
     {
       "id": "soldier_dim",
       "title": "次元突破小兵",
-      "desc": "次元突破主題全兵種外觀（藍紅雙陣營）",
+      "desc": "次元突破全兵種外觀",
       "previewUrl": "file:///android_asset/battle_visuals/soldier_dim.jpg",
       "patches": {
         "Prefab_Soldier/New_MeleeSoldier/New_MeleeSoldier_ActorInfo.bytes": [
@@ -218,8 +218,8 @@
   "monster": [
     {
       "id": "mst_dim_all",
-      "title": "次元突破野怪全套",
-      "desc": "一次套用次元突破藍紅 Buff、深淵魔龍與寶藏飛龍外觀",
+      "title": "次元突破全套",
+      "desc": "一次套用次元突破藍紅 Buff、深淵魔龍與寶藏飛龍",
       "previewUrl": "file:///android_asset/battle_visuals/mst_buff_dim.jpg",
       "patches": {
         "Prefab_Monster/Mst_91_NewBlueBuff/Mst_NewBlueBuff_Actorinfo.bytes": [
@@ -262,7 +262,7 @@
     {
       "id": "mst_buff_dim",
       "title": "藍紅 Buff（次元突破）",
-      "desc": "納克羅斯次元突破專屬藍紅 Buff 外觀",
+      "desc": "納克羅斯次元突破專屬藍紅Buff",
       "previewUrl": "file:///android_asset/battle_visuals/mst_buff_dim.jpg",
       "patches": {
         "Prefab_Monster/Mst_91_NewBlueBuff/Mst_NewBlueBuff_Actorinfo.bytes": [
@@ -307,8 +307,8 @@
     },
     {
       "id": "mst_caesar_fenwei",
-      "title": "凱撒全系列（賽季氛圍）",
-      "desc": "小凱撒、暗影凱撒與魔神凱撒全階段主題外觀",
+      "title": "進擊的巨人凱薩",
+      "desc": "只有第二階段和召喚會有",
       "previewUrl": "file:///android_asset/battle_visuals/mst_caesar_fenwei.jpg",
       "patches": {
         "Prefab_Monster/Mst_901_MiniCaesar/Mst_901_MiniCaesar_Actorinfo.bytes": [
@@ -366,7 +366,7 @@
     {
       "id": "mst_wyvern",
       "title": "寶藏飛龍（凡恩次元突破）",
-      "desc": "凡恩次元突破專屬寶藏飛龍外觀",
+      "desc": "凡恩次元突破專屬寶藏飛龍",
       "previewUrl": "file:///android_asset/battle_visuals/mst_wyvern.jpg",
       "patches": {
         "Prefab_Monster/Mst_103_TreasureWyvern/Mst_103_TreasureWyvern_Actorinfo.bytes": [
