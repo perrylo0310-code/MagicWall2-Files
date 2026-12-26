@@ -1,0 +1,393 @@
+{
+  "soldier": [
+    {
+      "id": "soldier_dim",
+      "title": "次元突破小兵",
+      "desc": "次元突破主題全兵種外觀（藍紅雙陣營）",
+      "previewUrl": "file:///android_asset/battle_visuals/soldier_dim.jpg",
+      "patches": {
+        "Prefab_Soldier/New_MeleeSoldier/New_MeleeSoldier_ActorInfo.bytes": [
+          "Prefab_Characters/Prefab_Soldier/New_MeleeSoldier/New_MeleeSoldier_01_LOD1",
+          "Prefab_Characters/Prefab_Soldier/New_MeleeSoldier/New_MeleeSoldier_01_LOD2",
+          "Prefab_Characters/Prefab_Soldier/New_MeleeSoldier/New_MeleeSoldier_01_LOD3"
+        ],
+        "Prefab_Soldier/New_MeleeSoldier/New_MeleeSoldier_Red_ActorInfo.bytes": [
+          "Prefab_Characters/Prefab_Soldier/New_MeleeSoldier/New_MeleeSoldier_01_Red_LOD1",
+          "Prefab_Characters/Prefab_Soldier/New_MeleeSoldier/New_MeleeSoldier_01_Red_LOD2",
+          "Prefab_Characters/Prefab_Soldier/New_MeleeSoldier/New_MeleeSoldier_01_Red_LOD3"
+        ],
+        "Prefab_Soldier/New_RangeSoldier/New_RangeSoldier_ActorInfo.bytes": [
+          "Prefab_Characters/Prefab_Soldier/New_RangeSoldier/New_RangeSoldier_01_LOD1",
+          "Prefab_Characters/Prefab_Soldier/New_RangeSoldier/New_RangeSoldier_01_LOD2",
+          "Prefab_Characters/Prefab_Soldier/New_RangeSoldier/New_RangeSoldier_01_LOD3"
+        ],
+        "Prefab_Soldier/New_RangeSoldier/New_RangeSoldier_Red_ActorInfo.bytes": [
+          "Prefab_Characters/Prefab_Soldier/New_RangeSoldier/New_Rangesoldier_01_Red_LOD1",
+          "Prefab_Characters/Prefab_Soldier/New_RangeSoldier/New_Rangesoldier_01_Red_LOD2",
+          "Prefab_Characters/Prefab_Soldier/New_RangeSoldier/New_Rangesoldier_01_Red_LOD3"
+        ],
+        "Prefab_Soldier/New_GoldRangeSoldier/New_GoldRangeSoldier_ActorInfo.bytes": [
+          "Prefab_Characters/Prefab_Soldier/New_GoldRangeSoldier/New_GoldRangeSoldier_01_LOD1",
+          "Prefab_Characters/Prefab_Soldier/New_GoldRangeSoldier/New_GoldRangeSoldier_01_LOD2",
+          "Prefab_Characters/Prefab_Soldier/New_GoldRangeSoldier/New_GoldRangeSoldier_01_LOD3"
+        ],
+        "Prefab_Soldier/New_GoldRangeSoldier_Red/New_GoldRangeSoldier_Red_ActorInfo.bytes": [
+          "Prefab_Characters/Prefab_Soldier/New_GoldRangeSoldier_Red/New_GoldRangeSoldier_01_Red_LOD1",
+          "Prefab_Characters/Prefab_Soldier/New_GoldRangeSoldier_Red/New_GoldRangeSoldier_01_Red_LOD2",
+          "Prefab_Characters/Prefab_Soldier/New_GoldRangeSoldier_Red/New_GoldRangeSoldier_01_Red_LOD3"
+        ],
+        "Prefab_Soldier/New_SuperSoldier/New_SuperSoldier_ActorInfo.bytes": [
+          "Prefab_Characters/Prefab_Soldier/New_SuperSoldier/501_SuperSoldier_01_LOD1",
+          "Prefab_Characters/Prefab_Soldier/New_SuperSoldier/501_SuperSoldier_01_LOD2",
+          "Prefab_Characters/Prefab_Soldier/New_SuperSoldier/501_SuperSoldier_01_LOD3"
+        ],
+        "Prefab_Soldier/New_SuperSoldier/New_SuperSoldier_Red_ActorInfo.bytes": [
+          "Prefab_Characters/Prefab_Soldier/New_SuperSoldier/501_SuperSoldier_01_Red_LOD1",
+          "Prefab_Characters/Prefab_Soldier/New_SuperSoldier/501_SuperSoldier_01_Red_LOD2",
+          "Prefab_Characters/Prefab_Soldier/New_SuperSoldier/501_SuperSoldier_01_Red_LOD3"
+        ],
+        "Prefab_Soldier/New_Truck/New_Truck_ActorInfo.bytes": [
+          "Prefab_Characters/Prefab_Soldier/New_Truck/501_Truck_01_LOD1",
+          "Prefab_Characters/Prefab_Soldier/New_Truck/501_Truck_01_LOD2",
+          "Prefab_Characters/Prefab_Soldier/New_Truck/501_Truck_01_LOD3"
+        ],
+        "Prefab_Soldier/New_Truck/New_Truck_Red_ActorInfo.bytes": [
+          "Prefab_Characters/Prefab_Soldier/New_Truck/501_Truck_01_Red_LOD1",
+          "Prefab_Characters/Prefab_Soldier/New_Truck/501_Truck_01_Red_LOD2",
+          "Prefab_Characters/Prefab_Soldier/New_Truck/501_Truck_01_Red_LOD3"
+        ],
+        "Prefab_Soldier/Soldier_Bow/Soldier_Bow_ActorInfo.bytes": [
+          "Prefab_Characters/Prefab_Soldier/Soldier_Bow/Soldier_Bow_01_LOD1",
+          "Prefab_Characters/Prefab_Soldier/Soldier_Bow/Soldier_Bow_01_LOD2",
+          "Prefab_Characters/Prefab_Soldier/Soldier_Bow/Soldier_Bow_01_LOD3"
+        ],
+        "Prefab_Soldier/Soldier_Bow/Soldier_Bow_Red_ActorInfo.bytes": [
+          "Prefab_Characters/Prefab_Soldier/Soldier_Bow/Soldier_Bow_01_Red_LOD1",
+          "Prefab_Characters/Prefab_Soldier/Soldier_Bow/Soldier_Bow_01_Red_LOD2",
+          "Prefab_Characters/Prefab_Soldier/Soldier_Bow/Soldier_Bow_01_Red_LOD3"
+        ]
+      }
+    },
+    {
+      "id": "soldier_93001",
+      "title": "偵探大作戰（柯南聯動）",
+      "desc": "偵探 VS 怪盜主題個性小兵",
+      "previewUrl": "https://dl.ops.kgtw.garenanow.com/CHT/MinionSkin/93001_big.png",
+      "folder": "Skin",
+      "suffix": "_KeNan"
+    },
+    {
+      "id": "soldier_93002",
+      "title": "哥布林出擊（史萊姆聯動）",
+      "desc": "關於我轉生變成史萊姆這檔事主題小兵",
+      "previewUrl": "https://dl.ops.kgtw.garenanow.com/CHT/MinionSkin/93002_big.png",
+      "folder": "Skin",
+      "suffix": "_93002"
+    },
+    {
+      "id": "soldier_93003",
+      "title": "肉桂甜點派對（大耳狗聯動）",
+      "desc": "三麗鷗大耳狗主題個性小兵",
+      "previewUrl": "https://dl.ops.kgtw.garenanow.com/CHT/MinionSkin/93003_big.png",
+      "folder": "Skin",
+      "suffix": "_93003"
+    },
+    {
+      "id": "soldier_93004",
+      "title": "巨人們集合（進擊的巨人聯動）",
+      "desc": "進擊的巨人主題個性小兵",
+      "previewUrl": "https://dl.ops.kgtw.garenanow.com/CHT/MinionSkin/93004_big.png",
+      "folder": "Skin",
+      "suffix": "_93004"
+    },
+    {
+      "id": "soldier_93005",
+      "title": "高速婆婆（膽大黨聯動）",
+      "desc": "膽大黨主題個性小兵",
+      "previewUrl": "https://dl.ops.kgtw.garenanow.com/CHT/MinionSkin/93005_big.png",
+      "folder": "Skin",
+      "suffix": "_93005"
+    },
+    {
+      "id": "soldier_93006",
+      "title": "偵探大作戰",
+      "desc": "偵探VS怪盜主題小兵造型",
+      "previewUrl": "https://dl.ops.kgtw.garenanow.com/CHT/MinionSkin/93006_big.png",
+      "folder": "Skin",
+      "suffix": "_93006"
+    }
+  ],
+  "organ": [
+    {
+      "id": "organ_dim_all",
+      "title": "次元突破（防禦塔＋主堡）",
+      "desc": "同時套用 5v5 藍紅外塔、高地塔與主堡次元突破外觀",
+      "previewUrl": "file:///android_asset/battle_visuals/organ_crystal_dim.jpg",
+      "patches": {
+        "Prefab_Organ/Crystal/New_BlueCrystal/New_BlueCrystal_Actorinfo.bytes": [
+          "Prefab_Characters/Prefab_Organ/Scene_Prop/P_5V5_03BlueCrystal_01/1/P_5V5_03BlueCrystal_01_Idle",
+          "Prefab_Characters/Prefab_Organ/Scene_Prop/P_5V5_03BlueCrystal_01/1/P_5V5_03BlueCrystal_01_Idle_Mid",
+          "Prefab_Characters/Prefab_Organ/Scene_Prop/P_5V5_03BlueCrystal_01/1/P_5V5_03BlueCrystal_01_Idle_Low",
+          "Prefab_Characters/Prefab_Organ/Scene_Prop/P_5V5_03BlueCrystal_01/1/P_5V5_03BlueCrystal_01_Idle_HD"
+        ],
+        "Prefab_Organ/Crystal/New_RedCrystal/New_RedCrystal_Actorinfo.bytes": [
+          "Prefab_Characters/Prefab_Organ/Scene_Prop/P_5V5_03RedCrystal_01/1/P_5V5_03RedCrystal_01_Idle",
+          "Prefab_Characters/Prefab_Organ/Scene_Prop/P_5V5_03RedCrystal_01/1/P_5V5_03RedCrystal_01_Idle_Mid",
+          "Prefab_Characters/Prefab_Organ/Scene_Prop/P_5V5_03RedCrystal_01/1/P_5V5_03RedCrystal_01_Idle_Low",
+          "Prefab_Characters/Prefab_Organ/Scene_Prop/P_5V5_03RedCrystal_01/1/P_5V5_03RedCrystal_01_Idle_HD"
+        ],
+        "Prefab_Organ/Tower/New_BlueTower/New_BlueTower_Actorinfo.bytes": [
+          "Prefab_Characters/Prefab_Organ/Scene_Prop/P_5V5_01BlueTower_01/1/P_5V5_01BlueTower_01_Idle",
+          "Prefab_Characters/Prefab_Organ/Scene_Prop/P_5V5_01BlueTower_01/1/P_5V5_01BlueTower_01_Idle_Mid",
+          "Prefab_Characters/Prefab_Organ/Scene_Prop/P_5V5_01BlueTower_01/1/P_5V5_01BlueTower_01_Idle_Low",
+          "Prefab_Characters/Prefab_Organ/Scene_Prop/P_5V5_01BlueTower_01/1/P_5V5_01BlueTower_01_Idle_HD"
+        ],
+        "Prefab_Organ/Tower/New_BlueTower_High/New_BlueTower_High_Actorinfo.bytes": [
+          "Prefab_Characters/Prefab_Organ/Scene_Prop/P_5V5_01BlueTower_01/1/P_5V5_01BlueTower_01_Idle",
+          "Prefab_Characters/Prefab_Organ/Scene_Prop/P_5V5_01BlueTower_01/1/P_5V5_01BlueTower_01_Idle_Mid",
+          "Prefab_Characters/Prefab_Organ/Scene_Prop/P_5V5_01BlueTower_01/1/P_5V5_01BlueTower_01_Idle_Low",
+          "Prefab_Characters/Prefab_Organ/Scene_Prop/P_5V5_01BlueTower_01/1/P_5V5_01BlueTower_01_Idle_HD"
+        ],
+        "Prefab_Organ/Tower/New_RedTower/New_RedTower_Actorinfo.bytes": [
+          "Prefab_Characters/Prefab_Organ/Scene_Prop/P_5V5_01RedTower_01/1/P_5V5_01RedTower_01_Idle",
+          "Prefab_Characters/Prefab_Organ/Scene_Prop/P_5V5_01RedTower_01/1/P_5V5_01RedTower_01_Idle_Mid",
+          "Prefab_Characters/Prefab_Organ/Scene_Prop/P_5V5_01RedTower_01/1/P_5V5_01RedTower_01_Idle_Low",
+          "Prefab_Characters/Prefab_Organ/Scene_Prop/P_5V5_01RedTower_01/1/P_5V5_01RedTower_01_Idle_HD"
+        ],
+        "Prefab_Organ/Tower/New_RedTower_High/New_RedTower_High_Actorinfo.bytes": [
+          "Prefab_Characters/Prefab_Organ/Scene_Prop/P_5V5_01RedTower_01/1/P_5V5_01RedTower_01_Idle",
+          "Prefab_Characters/Prefab_Organ/Scene_Prop/P_5V5_01RedTower_01/1/P_5V5_01RedTower_01_Idle_Mid",
+          "Prefab_Characters/Prefab_Organ/Scene_Prop/P_5V5_01RedTower_01/1/P_5V5_01RedTower_01_Idle_Low",
+          "Prefab_Characters/Prefab_Organ/Scene_Prop/P_5V5_01RedTower_01/1/P_5V5_01RedTower_01_Idle_HD"
+        ]
+      }
+    },
+    {
+      "id": "organ_dim_tower",
+      "title": "僅防禦塔（次元突破）",
+      "desc": "僅套用 5v5 藍紅外塔與高地塔次元突破外觀",
+      "previewUrl": "file:///android_asset/battle_visuals/organ_tower_dim.jpg",
+      "patches": {
+        "Prefab_Organ/Tower/New_BlueTower/New_BlueTower_Actorinfo.bytes": [
+          "Prefab_Characters/Prefab_Organ/Scene_Prop/P_5V5_01BlueTower_01/1/P_5V5_01BlueTower_01_Idle",
+          "Prefab_Characters/Prefab_Organ/Scene_Prop/P_5V5_01BlueTower_01/1/P_5V5_01BlueTower_01_Idle_Mid",
+          "Prefab_Characters/Prefab_Organ/Scene_Prop/P_5V5_01BlueTower_01/1/P_5V5_01BlueTower_01_Idle_Low",
+          "Prefab_Characters/Prefab_Organ/Scene_Prop/P_5V5_01BlueTower_01/1/P_5V5_01BlueTower_01_Idle_HD"
+        ],
+        "Prefab_Organ/Tower/New_BlueTower_High/New_BlueTower_High_Actorinfo.bytes": [
+          "Prefab_Characters/Prefab_Organ/Scene_Prop/P_5V5_01BlueTower_01/1/P_5V5_01BlueTower_01_Idle",
+          "Prefab_Characters/Prefab_Organ/Scene_Prop/P_5V5_01BlueTower_01/1/P_5V5_01BlueTower_01_Idle_Mid",
+          "Prefab_Characters/Prefab_Organ/Scene_Prop/P_5V5_01BlueTower_01/1/P_5V5_01BlueTower_01_Idle_Low",
+          "Prefab_Characters/Prefab_Organ/Scene_Prop/P_5V5_01BlueTower_01/1/P_5V5_01BlueTower_01_Idle_HD"
+        ],
+        "Prefab_Organ/Tower/New_RedTower/New_RedTower_Actorinfo.bytes": [
+          "Prefab_Characters/Prefab_Organ/Scene_Prop/P_5V5_01RedTower_01/1/P_5V5_01RedTower_01_Idle",
+          "Prefab_Characters/Prefab_Organ/Scene_Prop/P_5V5_01RedTower_01/1/P_5V5_01RedTower_01_Idle_Mid",
+          "Prefab_Characters/Prefab_Organ/Scene_Prop/P_5V5_01RedTower_01/1/P_5V5_01RedTower_01_Idle_Low",
+          "Prefab_Characters/Prefab_Organ/Scene_Prop/P_5V5_01RedTower_01/1/P_5V5_01RedTower_01_Idle_HD"
+        ],
+        "Prefab_Organ/Tower/New_RedTower_High/New_RedTower_High_Actorinfo.bytes": [
+          "Prefab_Characters/Prefab_Organ/Scene_Prop/P_5V5_01RedTower_01/1/P_5V5_01RedTower_01_Idle",
+          "Prefab_Characters/Prefab_Organ/Scene_Prop/P_5V5_01RedTower_01/1/P_5V5_01RedTower_01_Idle_Mid",
+          "Prefab_Characters/Prefab_Organ/Scene_Prop/P_5V5_01RedTower_01/1/P_5V5_01RedTower_01_Idle_Low",
+          "Prefab_Characters/Prefab_Organ/Scene_Prop/P_5V5_01RedTower_01/1/P_5V5_01RedTower_01_Idle_HD"
+        ]
+      }
+    },
+    {
+      "id": "organ_dim_crystal",
+      "title": "僅主堡（次元突破）",
+      "desc": "僅套用 5v5 藍紅主堡水晶次元突破外觀",
+      "previewUrl": "file:///android_asset/battle_visuals/organ_crystal_dim.jpg",
+      "patches": {
+        "Prefab_Organ/Crystal/New_BlueCrystal/New_BlueCrystal_Actorinfo.bytes": [
+          "Prefab_Characters/Prefab_Organ/Scene_Prop/P_5V5_03BlueCrystal_01/1/P_5V5_03BlueCrystal_01_Idle",
+          "Prefab_Characters/Prefab_Organ/Scene_Prop/P_5V5_03BlueCrystal_01/1/P_5V5_03BlueCrystal_01_Idle_Mid",
+          "Prefab_Characters/Prefab_Organ/Scene_Prop/P_5V5_03BlueCrystal_01/1/P_5V5_03BlueCrystal_01_Idle_Low",
+          "Prefab_Characters/Prefab_Organ/Scene_Prop/P_5V5_03BlueCrystal_01/1/P_5V5_03BlueCrystal_01_Idle_HD"
+        ],
+        "Prefab_Organ/Crystal/New_RedCrystal/New_RedCrystal_Actorinfo.bytes": [
+          "Prefab_Characters/Prefab_Organ/Scene_Prop/P_5V5_03RedCrystal_01/1/P_5V5_03RedCrystal_01_Idle",
+          "Prefab_Characters/Prefab_Organ/Scene_Prop/P_5V5_03RedCrystal_01/1/P_5V5_03RedCrystal_01_Idle_Mid",
+          "Prefab_Characters/Prefab_Organ/Scene_Prop/P_5V5_03RedCrystal_01/1/P_5V5_03RedCrystal_01_Idle_Low",
+          "Prefab_Characters/Prefab_Organ/Scene_Prop/P_5V5_03RedCrystal_01/1/P_5V5_03RedCrystal_01_Idle_HD"
+        ]
+      }
+    }
+  ],
+  "monster": [
+    {
+      "id": "mst_dim_all",
+      "title": "次元突破野怪全套",
+      "desc": "一次套用次元突破藍紅 Buff、深淵魔龍與寶藏飛龍外觀",
+      "previewUrl": "file:///android_asset/battle_visuals/mst_buff_dim.jpg",
+      "patches": {
+        "Prefab_Monster/Mst_91_NewBlueBuff/Mst_NewBlueBuff_Actorinfo.bytes": [
+          "Prefab_Characters/Prefab_Monster/Mst_91_NewBlueBuff/1/15010_Mst_91_NewBlueBuff_LOD1",
+          "Prefab_Characters/Prefab_Monster/Mst_91_NewBlueBuff/1/15010_Mst_91_NewBlueBuff_LOD1",
+          "Prefab_Characters/Prefab_Monster/Mst_91_NewBlueBuff/1/15010_Mst_91_NewBlueBuff_LOD1"
+        ],
+        "Prefab_Monster/Mst_92_NewRedBuff/Mst_NewRedBuff_Actorinfo.bytes": [
+          "Prefab_Characters/Prefab_Monster/Mst_92_NewRedBuff/1/15010_Mst_91_NewRedBuff_LOD1",
+          "Prefab_Characters/Prefab_Monster/Mst_92_NewRedBuff/1/15010_Mst_91_NewRedBuff_LOD1",
+          "Prefab_Characters/Prefab_Monster/Mst_92_NewRedBuff/1/15010_Mst_91_NewRedBuff_LOD1"
+        ],
+        "Prefab_Monster/B54_Jungle/Mst_NewBlueBuff_B54_Actorinfo.bytes": [
+          "Prefab_Characters/Prefab_Monster/Mst_91_NewBlueBuff/1/15010_Mst_91_NewBlueBuff_LOD1",
+          "Prefab_Characters/Prefab_Monster/Mst_91_NewBlueBuff/1/15010_Mst_91_NewBlueBuff_LOD1",
+          "Prefab_Characters/Prefab_Monster/Mst_91_NewBlueBuff/1/15010_Mst_91_NewBlueBuff_LOD1"
+        ],
+        "Prefab_Monster/B54_Jungle/Mst_NewRedBuff_B54_Actorinfo.bytes": [
+          "Prefab_Characters/Prefab_Monster/Mst_92_NewRedBuff/1/15010_Mst_91_NewRedBuff_LOD1",
+          "Prefab_Characters/Prefab_Monster/Mst_92_NewRedBuff/1/15010_Mst_91_NewRedBuff_LOD1",
+          "Prefab_Characters/Prefab_Monster/Mst_92_NewRedBuff/1/15010_Mst_91_NewRedBuff_LOD1"
+        ],
+        "Prefab_Monster/Mst_12_AbyssalDragon/Mst_12_AbyssalDragon_Actorinfo.bytes": [
+          "Prefab_Characters/Prefab_Monster/Mst_12_AbyssalDragon/Mst_1201_AbyssalDragon_LOD1",
+          "Prefab_Characters/Prefab_Monster/Mst_12_AbyssalDragon/Mst_1201_AbyssalDragon_LOD2",
+          "Prefab_Characters/Prefab_Monster/Mst_12_AbyssalDragon/Mst_1201_AbyssalDragon_LOD3"
+        ],
+        "Prefab_Monster/Mst_12_AbyssalDragon/Mst_13_AbyssalDragon_Actorinfo.bytes": [
+          "Prefab_Characters/Prefab_Monster/Mst_12_AbyssalDragon/Mst_1301_AbyssalDragon_LOD1",
+          "Prefab_Characters/Prefab_Monster/Mst_12_AbyssalDragon/Mst_1301_AbyssalDragon_LOD2",
+          "Prefab_Characters/Prefab_Monster/Mst_12_AbyssalDragon/Mst_1301_AbyssalDragon_LOD3"
+        ],
+        "Prefab_Monster/Mst_103_TreasureWyvern/Mst_103_TreasureWyvern_Actorinfo.bytes": [
+          "Prefab_Characters/Prefab_Monster/Mst_103_TreasureWyvern/Mst_103_TreasureWyvern_DiRenJie_LOD1",
+          "Prefab_Characters/Prefab_Monster/Mst_103_TreasureWyvern/Mst_103_TreasureWyvern_DiRenJie_LOD2",
+          "Prefab_Characters/Prefab_Monster/Mst_103_TreasureWyvern/Mst_103_TreasureWyvern_DiRenJie_LOD3"
+        ]
+      }
+    },
+    {
+      "id": "mst_buff_dim",
+      "title": "藍紅 Buff（次元突破）",
+      "desc": "納克羅斯次元突破專屬藍紅 Buff 外觀",
+      "previewUrl": "file:///android_asset/battle_visuals/mst_buff_dim.jpg",
+      "patches": {
+        "Prefab_Monster/Mst_91_NewBlueBuff/Mst_NewBlueBuff_Actorinfo.bytes": [
+          "Prefab_Characters/Prefab_Monster/Mst_91_NewBlueBuff/1/15010_Mst_91_NewBlueBuff_LOD1",
+          "Prefab_Characters/Prefab_Monster/Mst_91_NewBlueBuff/1/15010_Mst_91_NewBlueBuff_LOD1",
+          "Prefab_Characters/Prefab_Monster/Mst_91_NewBlueBuff/1/15010_Mst_91_NewBlueBuff_LOD1"
+        ],
+        "Prefab_Monster/Mst_92_NewRedBuff/Mst_NewRedBuff_Actorinfo.bytes": [
+          "Prefab_Characters/Prefab_Monster/Mst_92_NewRedBuff/1/15010_Mst_91_NewRedBuff_LOD1",
+          "Prefab_Characters/Prefab_Monster/Mst_92_NewRedBuff/1/15010_Mst_91_NewRedBuff_LOD1",
+          "Prefab_Characters/Prefab_Monster/Mst_92_NewRedBuff/1/15010_Mst_91_NewRedBuff_LOD1"
+        ],
+        "Prefab_Monster/B54_Jungle/Mst_NewBlueBuff_B54_Actorinfo.bytes": [
+          "Prefab_Characters/Prefab_Monster/Mst_91_NewBlueBuff/1/15010_Mst_91_NewBlueBuff_LOD1",
+          "Prefab_Characters/Prefab_Monster/Mst_91_NewBlueBuff/1/15010_Mst_91_NewBlueBuff_LOD1",
+          "Prefab_Characters/Prefab_Monster/Mst_91_NewBlueBuff/1/15010_Mst_91_NewBlueBuff_LOD1"
+        ],
+        "Prefab_Monster/B54_Jungle/Mst_NewRedBuff_B54_Actorinfo.bytes": [
+          "Prefab_Characters/Prefab_Monster/Mst_92_NewRedBuff/1/15010_Mst_91_NewRedBuff_LOD1",
+          "Prefab_Characters/Prefab_Monster/Mst_92_NewRedBuff/1/15010_Mst_91_NewRedBuff_LOD1",
+          "Prefab_Characters/Prefab_Monster/Mst_92_NewRedBuff/1/15010_Mst_91_NewRedBuff_LOD1"
+        ]
+      }
+    },
+    {
+      "id": "mst_dragon_dim",
+      "title": "深淵魔龍（次元突破）",
+      "desc": "亥犽次元突破專屬深淵魔龍外觀（含強化階段）",
+      "previewUrl": "file:///android_asset/battle_visuals/mst_dragon_dim.jpg",
+      "patches": {
+        "Prefab_Monster/Mst_12_AbyssalDragon/Mst_12_AbyssalDragon_Actorinfo.bytes": [
+          "Prefab_Characters/Prefab_Monster/Mst_12_AbyssalDragon/Mst_1201_AbyssalDragon_LOD1",
+          "Prefab_Characters/Prefab_Monster/Mst_12_AbyssalDragon/Mst_1201_AbyssalDragon_LOD2",
+          "Prefab_Characters/Prefab_Monster/Mst_12_AbyssalDragon/Mst_1201_AbyssalDragon_LOD3"
+        ],
+        "Prefab_Monster/Mst_12_AbyssalDragon/Mst_13_AbyssalDragon_Actorinfo.bytes": [
+          "Prefab_Characters/Prefab_Monster/Mst_12_AbyssalDragon/Mst_1301_AbyssalDragon_LOD1",
+          "Prefab_Characters/Prefab_Monster/Mst_12_AbyssalDragon/Mst_1301_AbyssalDragon_LOD2",
+          "Prefab_Characters/Prefab_Monster/Mst_12_AbyssalDragon/Mst_1301_AbyssalDragon_LOD3"
+        ]
+      }
+    },
+    {
+      "id": "mst_caesar_fenwei",
+      "title": "凱撒全系列（賽季氛圍）",
+      "desc": "小凱撒、暗影凱撒與魔神凱撒全階段主題外觀",
+      "previewUrl": "file:///android_asset/battle_visuals/mst_caesar_fenwei.jpg",
+      "patches": {
+        "Prefab_Monster/Mst_901_MiniCaesar/Mst_901_MiniCaesar_Actorinfo.bytes": [
+          "Prefab_Characters/Prefab_Monster/FenweiSkin/01/Mst_901_MiniCaesar_01_LOD1",
+          "Prefab_Characters/Prefab_Monster/FenweiSkin/01/Mst_901_MiniCaesar_01_LOD2",
+          "Prefab_Characters/Prefab_Monster/FenweiSkin/01/Mst_901_MiniCaesar_01_LOD3"
+        ],
+        "Prefab_Monster/Mst_95_DarkSlayer/DarkSlayer_Actorinfo.bytes": [
+          "Prefab_Characters/Prefab_Monster/FenweiSkin/01/Mst_95_DarkSlayer_01_LOD1",
+          "Prefab_Characters/Prefab_Monster/FenweiSkin/01/Mst_95_DarkSlayer_01_LOD2",
+          "Prefab_Characters/Prefab_Monster/FenweiSkin/01/Mst_95_DarkSlayer_01_LOD3"
+        ],
+        "Prefab_Monster/Mst_95_DarkSlayer/SDarkSlayer_Actorinfo.bytes": [
+          "Prefab_Characters/Prefab_Monster/FenweiSkin/01/Mst_95_DarkSlayer_S01_LOD1",
+          "Prefab_Characters/Prefab_Monster/FenweiSkin/01/Mst_95_DarkSlayer_S01_LOD2",
+          "Prefab_Characters/Prefab_Monster/FenweiSkin/01/Mst_95_DarkSlayer_S01_LOD3"
+        ],
+        "Prefab_Monster/Mst_902_AwakenedCaesar/AwakenedCaesar_Actorinfo.bytes": [
+          "Prefab_Characters/Prefab_Monster/FenweiSkin/01/Mst_903_AwakenedCaesar_01_LOD1",
+          "Prefab_Characters/Prefab_Monster/FenweiSkin/01/Mst_903_AwakenedCaesar_01_LOD2",
+          "Prefab_Characters/Prefab_Monster/FenweiSkin/01/Mst_903_AwakenedCaesar_01_LOD3"
+        ],
+        "Prefab_Monster/Mst_903_AbyssSlayer/AbyssSlayer_Actorinfo.bytes": [
+          "Prefab_Characters/Prefab_Monster/FenweiSkin/01/Mst_903_AwakenedCaesar_01_LOD1",
+          "Prefab_Characters/Prefab_Monster/FenweiSkin/01/Mst_903_AwakenedCaesar_01_LOD2",
+          "Prefab_Characters/Prefab_Monster/FenweiSkin/01/Mst_903_AwakenedCaesar_01_LOD3"
+        ],
+        "Prefab_Monster/Mst_904_ApeSlayer/ApeSlayer_Actorinfo.bytes": [
+          "Prefab_Characters/Prefab_Monster/FenweiSkin/01/Mst_903_AwakenedCaesar_01_LOD1",
+          "Prefab_Characters/Prefab_Monster/FenweiSkin/01/Mst_903_AwakenedCaesar_01_LOD2",
+          "Prefab_Characters/Prefab_Monster/FenweiSkin/01/Mst_903_AwakenedCaesar_01_LOD3"
+        ],
+        "Prefab_Monster/Mst_905_InifiteSlayer/InifiteSlayer_Actorinfo.bytes": [
+          "Prefab_Characters/Prefab_Monster/FenweiSkin/01/Mst_903_AwakenedCaesar_01_LOD1",
+          "Prefab_Characters/Prefab_Monster/FenweiSkin/01/Mst_903_AwakenedCaesar_01_LOD2",
+          "Prefab_Characters/Prefab_Monster/FenweiSkin/01/Mst_903_AwakenedCaesar_01_LOD3"
+        ],
+        "Prefab_Monster/Mst_906_ChronoAbyssSlayer/ChronoAbyssSlayer_Actorinfo.bytes": [
+          "Prefab_Characters/Prefab_Monster/FenweiSkin/01/Mst_903_AwakenedCaesar_01_LOD1",
+          "Prefab_Characters/Prefab_Monster/FenweiSkin/01/Mst_903_AwakenedCaesar_01_LOD2",
+          "Prefab_Characters/Prefab_Monster/FenweiSkin/01/Mst_903_AwakenedCaesar_01_LOD3"
+        ],
+        "Prefab_Monster/Mst_907_ChronoApeSlayer/ChronoApeSlayer_Actorinfo.bytes": [
+          "Prefab_Characters/Prefab_Monster/FenweiSkin/01/Mst_903_AwakenedCaesar_01_LOD1",
+          "Prefab_Characters/Prefab_Monster/FenweiSkin/01/Mst_903_AwakenedCaesar_01_LOD2",
+          "Prefab_Characters/Prefab_Monster/FenweiSkin/01/Mst_903_AwakenedCaesar_01_LOD3"
+        ],
+        "Prefab_Monster/Mst_908_ChronoInifiteSlayer/ChronoInifiteSlayer_Actorinfo.bytes": [
+          "Prefab_Characters/Prefab_Monster/FenweiSkin/01/Mst_903_AwakenedCaesar_01_LOD1",
+          "Prefab_Characters/Prefab_Monster/FenweiSkin/01/Mst_903_AwakenedCaesar_01_LOD2",
+          "Prefab_Characters/Prefab_Monster/FenweiSkin/01/Mst_903_AwakenedCaesar_01_LOD3"
+        ]
+      }
+    },
+    {
+      "id": "mst_wyvern",
+      "title": "寶藏飛龍（凡恩次元突破）",
+      "desc": "凡恩次元突破專屬寶藏飛龍外觀",
+      "previewUrl": "file:///android_asset/battle_visuals/mst_wyvern.jpg",
+      "patches": {
+        "Prefab_Monster/Mst_103_TreasureWyvern/Mst_103_TreasureWyvern_Actorinfo.bytes": [
+          "Prefab_Characters/Prefab_Monster/Mst_103_TreasureWyvern/Mst_103_TreasureWyvern_DiRenJie_LOD1",
+          "Prefab_Characters/Prefab_Monster/Mst_103_TreasureWyvern/Mst_103_TreasureWyvern_DiRenJie_LOD2",
+          "Prefab_Characters/Prefab_Monster/Mst_103_TreasureWyvern/Mst_103_TreasureWyvern_DiRenJie_LOD3"
+        ]
+      }
+    },
+    {
+      "id": "mst_rabbit_turtle",
+      "title": "躍擊兔 → 靈爪龜",
+      "desc": "將躍擊兔替換為靈爪龜",
+      "previewUrl": "file:///android_asset/battle_visuals/mst_rabbit_turtle.jpg",
+      "patches": {
+        "Prefab_Monster/Mst_104_Rabbit/Mst_104_Rabbit_Actorinfo.bytes": [
+          "Prefab_Characters/Prefab_Monster/Mst_99_Turtle/Mst_99_Turtle_LOD1",
+          "Prefab_Characters/Prefab_Monster/Mst_99_Turtle/Mst_99_Turtle_LOD2",
+          "Prefab_Characters/Prefab_Monster/Mst_99_Turtle/Mst_99_Turtle_LOD3"
+        ]
+      }
+    }
+  ]
+}
